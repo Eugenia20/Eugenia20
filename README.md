@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi there 👋, I'm Eugenia
 
-<!--
-**Eugenia20/Eugenia20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Backend Engineer specializing in Java, Python, C++, and PostgreSQL.
 
-Here are some ideas to get you started:
+- 🔭 **Currently working on:** A fraud detection platform for financial institutions using Isolation Forest (anomaly detection), Random Forest (fraud classification), and Rule Engine for bank rules.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 **Currently learning:** Microservices architecture and containerization with Docker & Kubernetes to build more scalable backend systems.
+
+- 👯 **Looking to collaborate on:** Backend systems, database design, and API development projects.
+
+- 💬 **Ask me about:** Java, Python, C++, PostgreSQL, or building robust backend architectures.
+
+- 📫 **How to reach me:** [Add your email or LinkedIn link here]
+
+- ⚡ **Fun fact:** I love solving complex backend problems and optimizing database performance.
