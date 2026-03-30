@@ -1,15 +1,15 @@
 ## Hi there 👋, I'm Eugenia
 
-I'm a Backend Engineer specializing in Java, Python, C++, and PostgreSQL.
+Backend Engineer | Java • Python • C++ • PostgreSQL
 
-- 🔭 **Currently working on:** A fraud detection platform for financial institutions using Isolation Forest (anomaly detection), Random Forest (fraud classification), and Rule Engine for bank rules.
+🔭 **Currently working on:** A full-stack Machine Learning–based Financial Fraud Detection System using FastAPI, XGBoost, and hybrid anomaly detection models. The system features real-time transaction monitoring, risk scoring, secure authentication, and admin-level analytics for fraud investigation.
 
-- 🌱 **Currently learning:** Microservices architecture and containerization with Docker & Kubernetes to build more scalable backend systems.
+🌱 **Leveling up with:** Microservices architecture, Docker, and Kubernetes—because scalable systems need scalable skills.
 
-- 👯 **Looking to collaborate on:** Backend systems, database design, and API development projects.
+👯 **Looking to collaborate on:** Machine Learning–driven backend systems, high-performance API development, scalable database architectures, and end-to-end CI/CD pipelines. I thrive on building systems that are both intelligent and resilient.
 
-- 💬 **Ask me about:** Java, Python, C++, PostgreSQL, or building robust backend architectures.
+💬 **Ask me about:** Java, Python, C++, PostgreSQL, FastAPI, or how ML and backend engineering come together to solve real-world problems.
 
-- 📫 **How to reach me:** [Add your email or LinkedIn link here]
+📫 **Reach me at:** [...... ]
 
 - ⚡ **Fun fact:** I love solving complex backend problems and optimizing database performance.
