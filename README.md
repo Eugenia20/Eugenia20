@@ -10,6 +10,6 @@ Backend Engineer | Java • Python • C++ • PostgreSQL
 
 💬 **Ask me about:** Java, Python, C++, PostgreSQL, FastAPI, or how ML and backend engineering come together to solve real-world problems.
 
-📫 **Reach me at:** [...... ]
+📫 **Reach me at:** [wakseuge@gmail.com ] Telegram:@Wakama_Eugenia 
 
 - ⚡ **Fun fact:** I love solving complex backend problems and optimizing database performance.
